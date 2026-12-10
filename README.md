@@ -4,6 +4,8 @@
 
 My work is driven by a deep interest in **Offensive Security**, **Cyber Threat Intelligence** and research into **Post-Quantum Cryptography** and **Quantum Computing**. I focus on evaluating system vulnerabilities and building quantum-resistant foundations for the future of digital security.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alessioflamini/)
+
 ---
 ### 🛠️ Languages and Tools
 <p>
